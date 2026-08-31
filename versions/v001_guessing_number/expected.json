@@ -1,0 +1,31 @@
+{
+  "core_version": "0.3.0",
+  "metrics": {
+    "onesided.rho_variance": 0.5,
+    "onesided.phi": 0.19804266721004873,
+    "onesided.tetrachoric": 0.5250708897113799,
+    "onesided.n_eff_phi": 3.4825121081250323,
+    "onesided.n_eff_tetrachoric": 1.7305804917667984,
+    "onesided.n_eff_true": 1.8,
+    "onesided.p1": 0.7015,
+    "onesided.ceiling_pool": 0.8565,
+    "onesided.ceiling_population": 0.9226666666666666,
+    "twosided.phi": 0.031071376645725797,
+    "twosided.tetrachoric": 0.06720669879019263,
+    "twosided.ceiling_pool": 0.9591666666666666,
+    "twosided.ceiling_population": 0.9655,
+    "twosided.ceiling_from_tetrachoric": 0.9785492335222156,
+    "twosided.ceiling_from_variance_rho": 0.7710448741943272,
+    "twosided.ceiling_from_phi": 0.9985478596762606,
+    "sweep.vc0.15.tetrachoric": 0.13346218706667423,
+    "sweep.vc0.15.phi": 0.0783035898461484,
+    "sweep.vc0.40.tetrachoric": 0.2917690062224865,
+    "sweep.vc0.40.phi": 0.1763320950086401,
+    "sweep.vc1.00.tetrachoric": 0.5044423243403435,
+    "sweep.vc1.00.phi": 0.32128608007020615,
+    "sweep.vc2.50.tetrachoric": 0.7133827787786723,
+    "sweep.vc2.50.phi": 0.49091605492808366,
+    "sweep.vc6.00.tetrachoric": 0.8528072140216828,
+    "sweep.vc6.00.phi": 0.6384995306242258
+  }
+}

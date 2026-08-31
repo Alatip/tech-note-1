@@ -1,0 +1,23 @@
+{
+  "core_version": "0.3.0",
+  "metrics": {
+    "n_models": 24,
+    "n_items": 1172,
+    "acc_mean": 0.5305034129692833,
+    "coverage": 0.7977815699658704,
+    "rho.phi": 0.6497447268106238,
+    "rho.tetra": 0.8647096472110438,
+    "rho.phi_strat": 0.06412987846544063,
+    "rho.tetra_strat": -0.10476159161686667,
+    "rho.phi_same_family": 0.6840976527347222,
+    "rho.phi_cross_family": 0.6474899015569185,
+    "rho.tetra_same_family": 0.8918656548594728,
+    "rho.tetra_cross_family": 0.8629272065545831,
+    "rho.tetra_strat_cross_family": -0.11403118972202715,
+    "neff.phi": 1.505256287535235,
+    "neff.tetra": 1.148967357509618,
+    "neff.phi_strat": 9.697019828779002,
+    "neff.tetra_strat": -17.027114031583764,
+    "neff.tetra_strat_cross_family": -14.790006280981673
+  }
+}
