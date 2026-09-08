@@ -1,0 +1,181 @@
+{
+ "task": "arc:challenge",
+ "n_items": 1172,
+ "source": "Open LLM Leaderboard v1 archive (HuggingFace org open-llm-leaderboard-old), frozen per-model `details` datasets; sha = dataset git revision when this manifest was written (2026-09-08)",
+ "used": [
+  {
+   "model": "meta-llama/Llama-2-7b-hf",
+   "dataset": "open-llm-leaderboard-old/details_meta-llama__Llama-2-7b-hf",
+   "sha": "297e285fda3d6fb174210a88a941e99e98056f34",
+   "last_modified": "2023-12-02T13:01:02.000Z"
+  },
+  {
+   "model": "meta-llama/Llama-2-13b-hf",
+   "dataset": "open-llm-leaderboard-old/details_meta-llama__Llama-2-13b-hf",
+   "sha": "0335fc4acc9a8eda4d616f93d53dee577bff076f",
+   "last_modified": "2023-12-02T13:12:01.000Z"
+  },
+  {
+   "model": "meta-llama/Llama-2-70b-hf",
+   "dataset": "open-llm-leaderboard-old/details_meta-llama__Llama-2-70b-hf",
+   "sha": "101de062efac85539ad6d289c96ec763d61e4787",
+   "last_modified": "2023-12-03T01:14:51.000Z"
+  },
+  {
+   "model": "meta-llama/Meta-Llama-3-8B",
+   "dataset": "open-llm-leaderboard-old/details_meta-llama__Meta-Llama-3-8B",
+   "sha": "db0a9a321c769ebd745b28f3509a6f14ee9a3eb5",
+   "last_modified": "2024-05-28T19:42:58.000Z"
+  },
+  {
+   "model": "mistralai/Mistral-7B-v0.1",
+   "dataset": "open-llm-leaderboard-old/details_mistralai__Mistral-7B-v0.1",
+   "sha": "7b4f5b61de1f8f11f143aa59f90349d79b8d16e5",
+   "last_modified": "2023-12-02T13:02:30.000Z"
+  },
+  {
+   "model": "mistralai/Mixtral-8x7B-v0.1",
+   "dataset": "open-llm-leaderboard-old/details_mistralai__Mixtral-8x7B-v0.1",
+   "sha": "16af2ad182b956e94b1beefbfef1c3bf6084dce2",
+   "last_modified": "2024-01-04T16:38:04.000Z"
+  },
+  {
+   "model": "Qwen/Qwen-7B",
+   "dataset": "open-llm-leaderboard-old/details_Qwen__Qwen-7B",
+   "sha": "8ba996bd4d66022c1cec7c1deedd92afb656bdc5",
+   "last_modified": "2023-12-01T14:59:07.000Z"
+  },
+  {
+   "model": "Qwen/Qwen-14B",
+   "dataset": "open-llm-leaderboard-old/details_Qwen__Qwen-14B",
+   "sha": "8cccb84d56a602b15c615d6852082b18edca1ef4",
+   "last_modified": "2023-12-01T14:58:02.000Z"
+  },
+  {
+   "model": "Qwen/Qwen1.5-7B",
+   "dataset": "open-llm-leaderboard-old/details_Qwen__Qwen1.5-7B",
+   "sha": "9145a4e6fa848d313020cb90818aebe53c8af54e",
+   "last_modified": "2024-02-18T05:46:55.000Z"
+  },
+  {
+   "model": "Qwen/Qwen1.5-72B",
+   "dataset": "open-llm-leaderboard-old/details_Qwen__Qwen1.5-72B",
+   "sha": "956be9d0f8a9dd9f6a0b87f619a6796533d8e6ef",
+   "last_modified": "2024-02-18T21:27:27.000Z"
+  },
+  {
+   "model": "tiiuae/falcon-40b",
+   "dataset": "open-llm-leaderboard-old/details_tiiuae__falcon-40b",
+   "sha": "e29a912c9923427bb31f3ff96f96009b596a5939",
+   "last_modified": "2023-12-03T19:46:05.000Z"
+  },
+  {
+   "model": "EleutherAI/gpt-j-6b",
+   "dataset": "open-llm-leaderboard-old/details_EleutherAI__gpt-j-6b",
+   "sha": "d7a94c6a73652919b68f419984d49681aec3ce82",
+   "last_modified": "2023-12-03T16:52:37.000Z"
+  },
+  {
+   "model": "google/gemma-7b",
+   "dataset": "open-llm-leaderboard-old/details_google__gemma-7b",
+   "sha": "7564338502c91c9291ecb04ea4718d75d3cd1043",
+   "last_modified": "2024-02-23T18:03:36.000Z"
+  },
+  {
+   "model": "google/gemma-2b",
+   "dataset": "open-llm-leaderboard-old/details_google__gemma-2b",
+   "sha": "169ea8a9c3528d61acdb2c164d0d51b76aca712e",
+   "last_modified": "2024-02-22T14:03:30.000Z"
+  },
+  {
+   "model": "microsoft/phi-2",
+   "dataset": "open-llm-leaderboard-old/details_microsoft__phi-2",
+   "sha": "ffbee054726981feed0f91879cd7e023a868cb58",
+   "last_modified": "2024-04-15T16:15:09.000Z"
+  },
+  {
+   "model": "microsoft/phi-1_5",
+   "dataset": "open-llm-leaderboard-old/details_microsoft__phi-1_5",
+   "sha": "4a101675c77357299abacf72f44820c678b4ebb7",
+   "last_modified": "2023-12-01T14:38:12.000Z"
+  },
+  {
+   "model": "01-ai/Yi-6B",
+   "dataset": "open-llm-leaderboard-old/details_01-ai__Yi-6B",
+   "sha": "d7774e4e16ec1c907ad05ae5a44897c30bfeba71",
+   "last_modified": "2023-12-01T14:47:33.000Z"
+  },
+  {
+   "model": "01-ai/Yi-34B",
+   "dataset": "open-llm-leaderboard-old/details_01-ai__Yi-34B",
+   "sha": "7ed6744a3c59fb5e2fd3cd84c65b824c3249caad",
+   "last_modified": "2023-12-01T14:52:34.000Z"
+  },
+  {
+   "model": "mosaicml/mpt-7b",
+   "dataset": "open-llm-leaderboard-old/details_mosaicml__mpt-7b",
+   "sha": "6298d5368d34454950e54dea552c7708f7403c89",
+   "last_modified": "2023-10-03T22:11:49.000Z"
+  },
+  {
+   "model": "mosaicml/mpt-30b",
+   "dataset": "open-llm-leaderboard-old/details_mosaicml__mpt-30b",
+   "sha": "d4062a9887375ca728f29a5c744f928424ac8f5f",
+   "last_modified": "2023-12-04T21:19:47.000Z"
+  },
+  {
+   "model": "bigscience/bloom-7b1",
+   "dataset": "open-llm-leaderboard-old/details_bigscience__bloom-7b1",
+   "sha": "b942710bb6cfb060186be06495b4fd82e86eb2d1",
+   "last_modified": "2023-12-04T13:10:08.000Z"
+  },
+  {
+   "model": "upstage/SOLAR-10.7B-v1.0",
+   "dataset": "open-llm-leaderboard-old/details_upstage__SOLAR-10.7B-v1.0",
+   "sha": "3ff7c52c50ee7ca1157bb2b09b4d701e564a160e",
+   "last_modified": "2023-12-13T16:12:55.000Z"
+  },
+  {
+   "model": "Deci/DeciLM-7B",
+   "dataset": "open-llm-leaderboard-old/details_Deci__DeciLM-7B",
+   "sha": "77251b39a4d5b7e0027a2c70921b9fef30d20947",
+   "last_modified": "2023-12-12T13:55:39.000Z"
+  },
+  {
+   "model": "TigerResearch/tigerbot-13b-base",
+   "dataset": "open-llm-leaderboard-old/details_TigerResearch__tigerbot-13b-base",
+   "sha": "e44741ee653dfb705f72a50b3826073410cae24b",
+   "last_modified": "2023-10-23T13:13:56.000Z"
+  }
+ ],
+ "excluded": [
+  {
+   "model": "tiiuae/falcon-7b",
+   "reason": "question order did not align with the pool (match 0.00); dropped by core.hfdata.matrix",
+   "dataset": "open-llm-leaderboard-old/details_tiiuae__falcon-7b",
+   "sha": "1bc1a643e57ba5b96fc8cce4e9ade85e04f82d5e",
+   "last_modified": "2023-12-03T17:58:23.000Z"
+  },
+  {
+   "model": "EleutherAI/gpt-neox-20b",
+   "reason": "question order did not align with the pool (match 0.00); dropped by core.hfdata.matrix",
+   "dataset": "open-llm-leaderboard-old/details_EleutherAI__gpt-neox-20b",
+   "sha": "009fb4a387b94a9a5bb13af3b4b8e19e1693b8a1",
+   "last_modified": "2023-12-03T17:14:50.000Z"
+  },
+  {
+   "model": "stabilityai/stablelm-base-alpha-7b",
+   "reason": "question order did not align with the pool (match 0.00); dropped by core.hfdata.matrix",
+   "dataset": "open-llm-leaderboard-old/details_stabilityai__stablelm-base-alpha-7b",
+   "sha": "00b0f8190adcdc2835ffd61c48e916760bc8a9c7",
+   "last_modified": "2023-10-15T02:46:14.000Z"
+  },
+  {
+   "model": "openlm-research/open_llama_7b",
+   "reason": "question order did not align with the pool (match 0.00); dropped by core.hfdata.matrix",
+   "dataset": "open-llm-leaderboard-old/details_openlm-research__open_llama_7b",
+   "sha": "e9794223cf0bb9b5a37ab0de808db6ed41125226",
+   "last_modified": "2023-10-18T17:26:57.000Z"
+  }
+ ]
+}
