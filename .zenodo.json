@@ -1,0 +1,12 @@
+{
+  "creators": [{"name": "Latipov, Aziz", "orcid": "0009-0003-8938-8223"}],
+  "license": "CC-BY-4.0",
+  "upload_type": "software",
+  "title": "tech-note-1: companion code for \"Effective Independence\"",
+  "description": "Code, data manifest and pre-registration for the technical note \"Effective Independence\" (https://alatip.github.io/effective-independence/, DOI 10.5281/zenodo.23132592).",
+  "keywords": ["language model ensembles", "test-time scaling", "reproducibility"],
+  "related_identifiers": [
+    {"identifier": "https://alatip.github.io/effective-independence/", "relation": "isSupplementTo", "scheme": "url", "resource_type": "publication-preprint"},
+    {"identifier": "10.5281/zenodo.23132592", "relation": "isSupplementTo", "scheme": "doi", "resource_type": "publication-preprint"}
+  ]
+}

@@ -6,6 +6,8 @@ fewer independent votes than the literature reports, because the effective
 number of votes is computed from the φ coefficient where the latent model
 implies the tetrachoric correlation.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23133109.svg)](https://doi.org/10.5281/zenodo.23133109) — archived release v1.0. The note itself: [doi:10.5281/zenodo.23132592](https://doi.org/10.5281/zenodo.23132592).
+
 Two kinds of measurement live here:
 
 - **Synthetic worlds** (`versions/v001`, `v002`) — the latent error
